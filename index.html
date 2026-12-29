@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;700&family=Noto+Serif:wght@500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Üst qırmızı zolaq -->
+  <div class="top-bar">
+    Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%! <a href="#">ShopNow</a>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo" id="logoLink">E-commerce</a>
+      <nav class="menu">
+        <a href="#" class="active" id="navHome">Home</a>
+        <a href="#" id="navContact">Contact</a>
+        <a href="#" id="navAbout">About</a>
+        <a href="#" id="navSignup">Sign Up</a>
+        <a href="#" id="navLogin">Log in</a>
+        <a href="#" class="btn-shop" id="navShop">Shop</a>
+      </nav>
+      <div class="nav-right">
+        <label class="search">
+          <input type="text" placeholder="What are you looking for?">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        </label>
+        <a href="#" aria-label="Cart" id="cartLink" class="cart-link"><svg viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-9H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span class="cart-count" id="cartCount" hidden>0</span></a>
+        <a href="#" class="user" id="userLink" title="Profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span id="usernameDisplay">username</span></a>
+        <a href="#" class="btn-logout" id="logoutBtn" hidden>Log out</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Ana səhifə ===== -->
+  <main id="homePage" class="page">
+
+    <!-- Hero -->
+    <section class="hero">
+      <img src="images/hero-iphone.png" alt="iPhone 14 Pro">
+      <div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span></div>
+    </section>
+
+    <!-- Shop Collection -->
+    <section class="container collection">
+      <div class="section-title">
+        <p class="tag">Featured</p>
+        <h2>Shop Collection</h2>
+      </div>
+      <div class="collection-grid">
+        <article class="card card-big">
+          <img src="images/headband.png" alt="Headband">
+          <div class="card-text"><h3>Headband</h3><a href="#">Collection →</a></div>
+        </article>
+        <article class="card">
+          <img src="images/earbuds.png" alt="Earbuds">
+          <div class="card-text"><h3>Earbuds</h3><a href="#">Collection →</a></div>
+        </article>
+        <article class="card">
+          <img src="images/cable.png" alt="Accessories">
+          <div class="card-text"><h3>Accessories</h3><a href="#">Collection →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Promotion -->
+    <div class="container section-title promo-title">
+      <p class="tag">Featured</p>
+      <h2>Promotion</h2>
+    </div>
+    <section class="promo">
+      <div class="promo-img"><img src="images/promo-man.png" alt="Man with headphones"></div>
+      <div class="promo-info">
+        <p class="promo-label">PROMOTION</p>
+        <h2>Hurry up! 40% OFF</h2>
+        <p>Thousands of high tech are waiting for you</p>
+        <small>Offer expires at:</small>
+        <ul class="timer">
+          <li><b>02</b>Days</li>
+          <li><b>12</b>Hours</li>
+          <li><b>45</b>Minutes</li>
+          <li><b>05</b>Seconds</li>
+        </ul>
+        <a href="#" class="btn-dark">Shop now</a>
+      </div>
+    </section>
+
+    <!-- Special promotion -->
+    <div class="container section-title special-title">
+      <p class="tag">Our Products</p>
+      <h2>Special promotion</h2>
+    </div>
+    <section class="iphone">
+      <div class="container iphone-inner">
+        <div class="iphone-text">
+          <p class="small">Pro.Beyond.</p>
+          <h2>IPhone 14 <strong>Pro</strong></h2>
+          <p>Created to change everything for the better. For everyone</p>
+          <a href="#" class="btn-outline">Shop Now</a>
+        </div>
+        <img src="images/iphone14.png" alt="iPhone 14 Pro">
+      </div>
+    </section>
+
+    <!-- Feedback -->
+    <section class="feedback">
+      <h2>Feedback Corner</h2>
+      <div class="reviews">
+        <blockquote>
+          <span class="quote">“</span>
+          <h4>Emily Wilson</h4>
+          <p>The customer experience was exceptional from start to finish. The website is user-friendly, the checkout process was smooth, and the clothes I ordered fit perfectly. I'm beyond satisfied!</p>
+        </blockquote>
+        <blockquote class="pink">
+          <span class="quote">“</span>
+          <h4>James Anderson</h4>
+          <p>I was impressed by the quality of the products and the speed of delivery. The customer service team was helpful and resolved my order quickly.</p>
+        </blockquote>
+        <blockquote>
+          <span class="quote">“</span>
+          <h4>Olivia Martinez</h4>
+          <p>I had a great experience shopping on this website. The clothes I bought are fashionable and comfortable. Highly satisfied!</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Explore Our Products -->
+    <div class="container section-title explore-title" id="products">
+      <p class="tag">Our Products</p>
+      <h2>Explore Our Products</h2>
+    </div>
+    <section class="products">
+      <article class="product">
+        <div class="pic"><img src="images/popular.png" alt="Popular products"></div>
+        <h3>Popular Products</h3>
+        <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease of use.</p>
+        <a href="#" class="btn-line">Shop Now</a>
+      </article>
+      <article class="product light">
+        <div class="pic"><img src="images/ipad.png" alt="iPad Pro"></div>
+        <h3>Ipad Pro</h3>
+        <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease of use.</p>
+        <a href="#" class="btn-line">Shop Now</a>
+      </article>
+      <article class="product gray">
+        <div class="pic"><img src="images/samsung.png" alt="Samsung Galaxy"></div>
+        <h3>Samsung Galaxy</h3>
+        <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease of use.</p>
+        <a href="#" class="btn-line">Shop Now</a>
+      </article>
+      <article class="product dark">
+        <div class="pic"><img src="images/macbook.png" alt="Macbook Pro"></div>
+        <h3>Macbook Pro</h3>
+        <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease of use.</p>
+        <a href="#" class="btn-line">Shop Now</a>
+      </article>
+    </section>
+  </main>
+
+  <!-- ===== Shop səhifəsi ===== -->
+  <main id="shopPage" class="page" hidden>
+    <div class="container shop">
+      <h2 class="page-title">Shop</h2>
+      <div class="shop-layout">
+        <aside class="shop-side">
+          <input type="text" id="shopSearch" placeholder="search" class="shop-search">
+          <h4>Category</h4>
+          <ul class="cat-list" id="catList">
+            <li data-cat="Clothing">Clothing</li>
+            <li data-cat="Footwear">Footwear</li>
+            <li data-cat="Accessories">Accessories</li>
+            <li data-cat="Tablets">Tablets</li>
+            <li data-cat="Gaming">Gaming</li>
+            <li data-cat="Electronics">Electronics</li>
+          </ul>
+          <h4>Rate</h4>
+          <ul class="rate-list" id="rateList">
+            <li data-rate="5">★★★★★</li>
+            <li data-rate="4">★★★★☆ &amp; up</li>
+            <li data-rate="3">★★★☆☆ &amp; up</li>
+            <li data-rate="2">★★☆☆☆ &amp; up</li>
+            <li data-rate="1">★☆☆☆☆ &amp; up</li>
+          </ul>
+        </aside>
+        <section class="shop-main">
+          <div class="shop-top">
+            <button type="button" class="btn-red" id="allProducts">All products</button>
+            <span class="shop-count" id="shopCount"></span>
+            <select id="sortBy">
+              <option value="">Sort by</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="rate">Rating</option>
+              <option value="name">Name</option>
+            </select>
+          </div>
+          <div class="shop-grid" id="shopGrid"></div>
+          <p class="empty-msg" id="shopEmpty" hidden>No products found.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Cart səhifəsi ===== -->
+  <main id="cartPage" class="page" hidden>
+    <div class="container cart">
+      <h2 class="page-title">Cart</h2>
+      <div class="cart-table" id="cartTable">
+        <div class="cart-row cart-head">
+          <span>Product</span><span>Price</span><span>Quantity</span><span>Subtotal</span><span></span>
+        </div>
+        <div id="cartRows"></div>
+      </div>
+      <p class="empty-msg" id="cartEmpty" hidden>Your cart is empty.</p>
+      <div class="cart-total">
+        <h3>Cart total</h3>
+        <div class="ct-row"><span>Subtotal</span><span id="ctSubtotal">0.00$</span></div>
+        <div class="ct-row"><span>Shipping</span><span>free</span></div>
+        <div class="ct-row"><span>Total</span><span id="ctTotal">0.00$</span></div>
+        <button type="button" class="btn-red" id="checkoutBtn">Proceed to checkout</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Product səhifəsi ===== -->
+  <main id="productPage" class="page" hidden>
+    <div class="container product-page">
+      <p class="crumbs"><a href="#" id="crumbHome">Home</a> / <a href="#" id="crumbShop">Shop</a> / <span id="pdCrumb"></span></p>
+      <div class="pd" id="productDetail"></div>
+      <h3 class="related-title"><span></span>Related Item</h3>
+      <div class="shop-grid related-grid" id="relatedGrid"></div>
+    </div>
+  </main>
+
+  <!-- ===== Checkout səhifəsi ===== -->
+  <main id="checkoutPage" class="page" hidden>
+    <form class="container checkout" id="checkoutForm" novalidate>
+      <h2 class="page-title">Checkout</h2>
+      <div class="co-grid">
+        <div class="co-left">
+          <label for="coName">First name</label>
+          <input type="text" id="coName" autocomplete="given-name">
+          <label for="coSurname">Last name</label>
+          <input type="text" id="coSurname" autocomplete="family-name">
+          <label for="coCountry">Country</label>
+          <select id="coCountry">
+            <option value="">Select country</option>
+            <option>Azerbaijan</option>
+            <option>Turkey</option>
+            <option>Georgia</option>
+            <option>United Kingdom</option>
+            <option>United States</option>
+            <option>Germany</option>
+          </select>
+          <label for="coStreet">Street address</label>
+          <input type="text" id="coStreet" autocomplete="street-address">
+          <label for="coCity">Town / City</label>
+          <input type="text" id="coCity" autocomplete="address-level2">
+          <label for="coZip">Zip</label>
+          <input type="text" id="coZip" class="short" autocomplete="postal-code">
+          <label for="coTel">Tel</label>
+          <input type="tel" id="coTel" autocomplete="tel">
+          <label for="coEmail">Email</label>
+          <input type="email" id="coEmail" autocomplete="email">
+          <label class="check"><input type="checkbox" id="coTerms"> Agree to terms and conditions</label>
+        </div>
+        <div class="co-right">
+          <div class="cards"><span>VISA</span><span>MasterCard</span><span>AMEX</span><span>DISCOVER</span><span>Maestro</span></div>
+          <label for="cardNumber">Card number</label>
+          <input type="text" id="cardNumber" inputmode="numeric" placeholder="0000 0000 0000 0000" autocomplete="cc-number">
+          <div class="card-row">
+            <div><label for="cardMM">Expiration(MM)</label><input type="text" id="cardMM" inputmode="numeric" maxlength="2" placeholder="MM"></div>
+            <div><label for="cardYY">Expiration(YY)</label><input type="text" id="cardYY" inputmode="numeric" maxlength="2" placeholder="YY"></div>
+            <div><label for="cardCvc">Card security code</label><input type="text" id="cardCvc" inputmode="numeric" maxlength="4" placeholder="CVC"></div>
+          </div>
+          <div class="ct-row"><span>Subtotal</span><span id="coSubtotal">0.00$</span></div>
+          <div class="ct-row"><span>Shipping</span><span>FREE</span></div>
+          <div class="ct-row"><span>Total</span><span id="coTotal">0.00$</span></div>
+          <button type="submit" class="btn-red place-order">Place order</button>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <!-- ===== About səhifəsi ===== -->
+  <main id="aboutPage" class="page" hidden>
+    <div class="container about">
+      <p class="crumbs">Home / About</p>
+      <section class="about-story">
+        <div>
+          <h2>Our Story</h2>
+          <p>Launched in 2015, Exclusive is South Asia's premier online shopping marketplace with an active presence in Bangladesh. Supported by wide range of tailored marketing, data and service solutions, Exclusive has 10,500 sellers and 300 brands and serves 3 millions customers across the region.</p>
+          <p>Exclusive has more than 1 Million products to offer, growing at a very fast. Exclusive offers a diverse assortment in categories ranging from consumer.</p>
+        </div>
+        <div class="about-pic">SHOPPING<br>ONLINE</div>
+      </section>
+      <section class="team">
+        <article><div class="team-pic">Rasul</div><h4>Rasul Qasimov</h4><p>Founder &amp; Chairman</p></article>
+        <article><div class="team-pic">Tamerlan</div><h4>Tamerlan Amirbeyov</h4><p>Managing Director</p></article>
+        <article><div class="team-pic">Khalil</div><h4>Khalil Rzayev</h4><p>Product Designer</p></article>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== Contact səhifəsi ===== -->
+  <main id="contactPage" class="page" hidden>
+    <div class="container contact">
+      <p class="crumbs">Home / <span>Contact</span></p>
+      <div class="contact-grid">
+        <aside class="contact-info">
+          <h4><i>☎</i> Call To Us</h4>
+          <p>We are available 24/7, 7 days a week.</p>
+          <p>Phone: +8801611112222</p>
+          <hr>
+          <h4><i>✉</i> Write To US</h4>
+          <p>Fill out our form and we will contact you within 24 hours.</p>
+          <p>Emails: customer@exclusive.com</p>
+          <p>Emails: support@exclusive.com</p>
+        </aside>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="cf-row">
+            <input type="text" id="cfName" placeholder="Your Name *">
+            <input type="email" id="cfEmail" placeholder="Your Email *">
+            <input type="tel" id="cfPhone" placeholder="Your Phone *">
+          </div>
+          <textarea id="cfMessage" placeholder="Your Message"></textarea>
+          <button type="submit" class="btn-red">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Profile səhifəsi ===== -->
+  <main id="profilePage" class="page" hidden>
+    <div class="container profile">
+      <button type="button" class="btn-red" id="myProductsBtn">My products for sale</button>
+      <section class="profile-card">
+        <h2>User Details</h2>
+        <p><b>Name:</b> <span id="pfName"></span></p>
+        <p><b>Surname:</b> <span id="pfSurname"></span></p>
+        <p><b>Email:</b> <span id="pfEmail"></span></p>
+        <p><b>Username:</b> <span id="pfUsername"></span></p>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== User products səhifəsi ===== -->
+  <main id="userProductsPage" class="page" hidden>
+    <div class="container up">
+      <div class="up-top">
+        <h2 class="page-title">User products</h2>
+        <button type="button" class="btn-blue" id="newProductBtn">Yeni məhsul</button>
+      </div>
+      <div class="up-scroll">
+        <table class="up-table">
+          <thead>
+            <tr><th>Id</th><th>Brend</th><th>Model</th><th>Kateqoriya</th><th>Şəkil</th><th>Qiymət</th><th>Reytinq</th><th>Əməliyyatlar</th></tr>
+          </thead>
+          <tbody id="upBody"></tbody>
+        </table>
+      </div>
+      <p class="empty-msg" id="upEmpty" hidden>Hələ məhsul yoxdur.</p>
+    </div>
+  </main>
+
+  <!-- ===== New product səhifəsi ===== -->
+  <main id="newProductPage" class="page" hidden>
+    <div class="container np">
+      <form class="np-card" id="productForm" novalidate>
+        <h2 id="pmTitle">New product</h2>
+
+        <label for="pmBrand">Brand</label>
+        <input type="text" id="pmBrand" placeholder="e.g. Samsung">
+
+        <label for="pmModel">Model</label>
+        <input type="text" id="pmModel" placeholder="e.g. Galaxy S23">
+
+        <label for="pmCat">Category</label>
+        <input type="text" id="pmCat" list="catOptions" placeholder="e.g. Electronics">
+        <datalist id="catOptions">
+          <option value="Clothing"><option value="Footwear"><option value="Accessories">
+          <option value="Tablets"><option value="Gaming"><option value="Electronics">
+        </datalist>
+
+        <label for="pmDesc">Description</label>
+        <textarea id="pmDesc" placeholder="Short description of the product"></textarea>
+
+        <div class="np-row">
+          <div>
+            <label for="pmPrice">Price ($)</label>
+            <input type="number" id="pmPrice" min="0" step="0.01" placeholder="0.00">
+          </div>
+          <div>
+            <label for="pmRate">Rating (1-5)</label>
+            <input type="number" id="pmRate" min="1" max="5" step="1" placeholder="5">
+          </div>
+        </div>
+
+        <label for="pmImg">Image URL</label>
+        <input type="url" id="pmImg" placeholder="https://...">
+
+        <div class="np-preview">
+          <span>Preview</span>
+          <img id="pmPreview" alt="Preview" hidden>
+          <p id="pmPreviewEmpty">Image preview will appear here</p>
+        </div>
+
+        <div class="np-btns">
+          <button type="submit" class="btn-red">Save</button>
+          <button type="reset" class="btn-outline-red" id="pmReset">Reset</button>
+          <button type="button" class="btn-gray" id="pmCancel">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- ===== Sign Up səhifəsi ===== -->
+  <main id="signupPage" class="page auth-page" hidden>
+    <form class="auth-box" id="signupForm" novalidate>
+      <h2>Create an account</h2>
+      <label for="suName">Name</label>
+      <input type="text" id="suName" autocomplete="given-name">
+      <label for="suSurname">Surname</label>
+      <input type="text" id="suSurname" autocomplete="family-name">
+      <label for="suEmail">Email</label>
+      <input type="email" id="suEmail" autocomplete="email">
+      <label for="suUsername">Username</label>
+      <input type="text" id="suUsername" autocomplete="username">
+      <label for="suPassword">Password</label>
+      <input type="password" id="suPassword" autocomplete="new-password">
+      <button type="submit" class="auth-btn">Create account</button>
+      <p class="auth-alt">Already have an account? <a href="#" id="toLogin">Log in</a></p>
+    </form>
+  </main>
+
+  <!-- ===== Log in səhifəsi ===== -->
+  <main id="loginPage" class="page auth-page" hidden>
+    <form class="auth-box" id="loginForm" novalidate>
+      <h2>Log in</h2>
+      <label for="liUsername">Username</label>
+      <input type="text" id="liUsername" autocomplete="username">
+      <label for="liPassword">Password</label>
+      <input type="password" id="liPassword" autocomplete="current-password">
+      <button type="submit" class="auth-btn">Log in</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4 class="brand">Exclusive</h4>
+        <h5>Subscribe</h5>
+        <p>Get 10% off your first order</p>
+        <form class="subscribe">
+          <input type="email" placeholder="Enter your email">
+          <button type="button" aria-label="Send">➤</button>
+        </form>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <p>111 Bijoy sarani, Dhaka,<br>DH 1515, Bangladesh.</p>
+        <p>exclusive@gmail.com</p>
+        <p>+88015-88888-9999</p>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="#">My Account</a>
+        <a href="#">Login / Register</a>
+        <a href="#">Cart</a>
+        <a href="#">Wishlist</a>
+        <a href="#">Shop</a>
+      </div>
+      <div>
+        <h4>Quick Link</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms Of Use</a>
+        <a href="#">FAQ</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Download App</h4>
+        <small>Save $3 with App New User Only</small>
+        <a href="#" class="store"><span>GET IT ON</span>Google Play</a>
+        <a href="#" class="store"><span>Download on the</span>App Store</a>
+        <div class="social"><a href="#">f</a><a href="#">𝕏</a><a href="#">◎</a><a href="#">in</a></div>
+      </div>
+    </div>
+    <p class="copy">© Copyright Rimel 2022. All right reserved</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
